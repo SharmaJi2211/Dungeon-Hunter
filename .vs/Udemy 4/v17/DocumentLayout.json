@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Udemy 4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|D:\\Udemy 4\\assets\\scripts\\exitportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exitportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|D:\\Udemy 4\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|d:\\udemy 4\\assets\\scripts\\gamesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|d:\\udemy 4\\assets\\scripts\\scene persist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scene persist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|D:\\Udemy 4\\assets\\scripts\\coinbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\coinbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|D:\\Udemy 4\\assets\\scripts\\enemy movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|D:\\Udemy 4\\assets\\scripts\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB2C8C56-2861-E228-A104-DD15E20E6E4B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Scene Persist.cs",
+              "DocumentMoniker": "D:\\Udemy 4\\Assets\\Scripts\\Scene Persist.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Scene Persist.cs",
+              "ToolTip": "D:\\Udemy 4\\Assets\\Scripts\\Scene Persist.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Scene Persist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-05T19:29:57.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameSession.cs",
+              "DocumentMoniker": "D:\\Udemy 4\\Assets\\Scripts\\GameSession.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameSession.cs",
+              "ToolTip": "D:\\Udemy 4\\Assets\\Scripts\\GameSession.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameSession.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T19:20:37.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CoinBehaviour.cs",
+              "DocumentMoniker": "D:\\Udemy 4\\Assets\\Scripts\\CoinBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CoinBehaviour.cs",
+              "ToolTip": "D:\\Udemy 4\\Assets\\Scripts\\CoinBehaviour.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CoinBehaviour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-04T16:45:42.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "D:\\Udemy 4\\Assets\\Scripts\\Bullet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bullet.cs",
+              "ToolTip": "D:\\Udemy 4\\Assets\\Scripts\\Bullet.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bullet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T15:36:57.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExitPortal.cs",
+              "DocumentMoniker": "D:\\Udemy 4\\Assets\\Scripts\\ExitPortal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ExitPortal.cs",
+              "ToolTip": "D:\\Udemy 4\\Assets\\Scripts\\ExitPortal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ExitPortal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T15:46:55.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "D:\\Udemy 4\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "D:\\Udemy 4\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAcwHUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T17:14:55.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Enemy Movement.cs",
+              "DocumentMoniker": "D:\\Udemy 4\\Assets\\Scripts\\Enemy Movement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy Movement.cs",
+              "ToolTip": "D:\\Udemy 4\\Assets\\Scripts\\Enemy Movement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy Movement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T16:19:19.513Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
